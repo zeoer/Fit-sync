@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct WalkSyncApp: App {
+struct FitSyncApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

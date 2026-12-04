@@ -375,7 +375,7 @@ struct ContentView: View {
                     .disabled(isWorking)
                 }
             }
-            .navigationTitle("步数同步")
+            .navigationTitle("FitSync")
             .scrollDismissesKeyboard(.interactively)
             .toolbar {
                 ToolbarItemGroup(placement: .keyboard) {

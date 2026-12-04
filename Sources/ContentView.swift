@@ -72,7 +72,7 @@ enum StepSimulator {
             var guardLoops = 0
             while currentTotal < targetWithJitter && guardLoops < 15 {
                 let extraSteps = Int.random(in: 380...680)
-                let extraStartSec = Double.random(in: (17 * 3600 + 50 * 60)...(21 * 3600 + 40 * 60))
+                let extraStartSec = Double.random(in: 64200.0...78000.0)
                 rawCandidates.append((extraStartSec, extraSteps))
                 currentTotal += extraSteps
                 guardLoops += 1

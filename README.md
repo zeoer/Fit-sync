@@ -1,1 +1,1 @@
-# walk-sync
+# fit-sync

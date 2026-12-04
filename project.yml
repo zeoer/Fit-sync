@@ -12,7 +12,7 @@ targets:
       - path: Sources
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.personal.walksync
+        PRODUCT_BUNDLE_IDENTIFIER: com.personal.fitsync
         MARKETING_VERSION: "1.0.0"
         CURRENT_PROJECT_VERSION: "1"
         SWIFT_VERSION: "5.0"
@@ -24,7 +24,7 @@ targets:
     info:
       path: Info.plist
       properties:
-        CFBundleDisplayName: WalkSync
+        CFBundleDisplayName: FitSync
         CFBundleShortVersionString: "$(MARKETING_VERSION)"
         CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         UILaunchScreen: {}
